@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#05040d">
+<title>Every flower led me to you</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="stage">
+  <canvas id="gl"></canvas>
+  <div id="shade"></div>
+
+  <p id="pov">
+    <span>POV: <b>You said you wanted flowers...</b></span>
+    <span>he turned a whole garden into you 🦋</span>
+  </p>
+  <p id="final" aria-label="Every flower led me to you."></p>
+
+  <section id="editor" aria-hidden="true">
+    <header><i></i><i></i><i></i><em>her-garden — webgl</em></header>
+    <pre id="code"></pre>
+    <footer><s></s>live<span>JavaScript</span><span id="pos">Ln 1, Col 1</span></footer>
+  </section>
+
+  <button id="mute" type="button" aria-label="Unmute video">🔇</button>
+  <button id="start" type="button" hidden>Tap to begin ✿</button>
+</main>
+<video id="video" muted playsinline webkit-playsinline preload="auto"></video>
+<script src="assets/video/track.js"></script>
+<script src="script.js"></script>
+<script src="extras.js"></script>
+<script src="memories.js"></script>
+<script src="more.js"></script>
+<script src="cute.js"></script>
+</body>
+</html>
