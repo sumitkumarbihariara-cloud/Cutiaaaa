@@ -1,7 +1,7 @@
 'use strict';
 /* ====== settings you can change ====== */
 const CONFIG = {
-  video: 'assets/video/portrait-packed.mp4', // top half = picture, bottom half = background mask
+  video: 'video/portrait-packed.mp4', // top half = picture, bottom half = background mask
   videoStart: 15.6,          // second at which the face first appears
   skip: [[2.6, 3.6], [4.3, 10], [11.6, 15.5]], // blurry turns + extreme close-ups; use [] to play the whole video
   povLine: true,
@@ -365,7 +365,7 @@ video.muted = true; video.loop = true;
 // opened straight from disk: WebGL may not read file:// video, so use the inlined copy
 function loadVideo() {
   if (window.VIDEO_DATA) { video.src = window.VIDEO_DATA; return; }
-  if (location.protocol === 'file:') { const s = document.createElement('script'); s.src = 'assets/video/video-data.js'; s.onload = () => video.src = window.VIDEO_DATA; document.body.appendChild(s); }
+  if (location.protocol === 'file:') { const s = document.createElement('script'); s.src = 'video/video-data.js'; s.onload = () => video.src = window.VIDEO_DATA; document.body.appendChild(s); }
   else video.src = CONFIG.video;
 }
 video.addEventListener('loadeddata', () => videoReady = true);

@@ -3,7 +3,7 @@
 const ME = {
   name: 'Rashi',                         // shown on the envelope and written by the fireflies
   since: '2026-04-13',                           // your special date, 'YYYY-MM-DD' ('' = she/you can pick it in the menu)
-  song: 'assets/audio/song.mp3',         // '' = soft built-in music box
+  song: 'audio/song.mp3',         // '' = soft built-in music box
   photos: [                              // replace src with e.g. 'assets/photos/1.jpg'
     { src: STILLS[0], caption: 'That smile.' },
     { src: STILLS[1], caption: 'My favourite view.' },
